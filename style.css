@@ -76,7 +76,7 @@ height:100vh;
 background:
 linear-gradient(rgba(0,0,0,.6),
 rgba(0,0,0,.6)),
-url(url('images/biryani.png'));
+url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVLAIfYsmRdUfwezX58PVBjhrG542rT0Nvb94kFc86KjNGOB-7M0NjO9Y&s=10');
 background-size:cover;
 background-position:center;
 display:flex;
